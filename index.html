@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nageshwaran Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+
+<body>
+
+    <div class="cursor"></div>
+
+    <nav>
+        <h2>Welcome</h2>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="https://www.linkedin.com/in/nageshwarans/">Linkedin</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Hi, I'm <span>Nageshwaran</span></h1>
+
+            <h2 id="typing"></h2>
+
+            <p>
+                Java  | Html | Css | React.js | Node.js | SQL | Git
+            </p>
+
+            <a href="resume.pdf" class="btn">Download Resume</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpeg" alt="Profile" id="profilePic">
+        </div>
+
+    </section>
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+
+        <p>
+            I am a B.Tech Information Technology student at Saveetha School of Engineering with a strong interest in Full Stack Development and Software Engineering.
+
+Currently, I am building my expertise in HTML, CSS, JavaScript, React.js, Node.js, and modern web technologies through hands-on projects and continuous learning.
+
+I enjoy developing responsive web applications, solving real-world problems, and improving user experiences through clean and efficient code.
+
+My goal is to begin my career as a Full Stack Developer or Software Engineer, where I can contribute to impactful products while continuously learning and growing in the technology industry.
+
+        </p>
+
+    </section>
+
+    <section id="skills" class="card">
+
+        <h2>Skills</h2>
+
+        <div class="skills">
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Node</span>
+            <span>SQL</span>
+            <span>Git</span>
+            <span></span>
+
+        </div>
+
+    </section>
+
+    <section id="experience" class="card">
+
+        <h2>Certification</h2>
+
+        <div class="exp-box">
+            <h3>YAFE Engineering</h3>
+            <p>Intern</p>
+        </div>
+
+        <div class="exp-box">
+            <h3>Weskill</h3>
+            <p>Intern</p>
+        </div>
+
+        <div class="exp-box">
+            <h3>Freelance Video Editor</h3>
+            <p>YouTube & Social Media Projects</p>
+        </div>
+
+    </section>
+
+    <section id="projects" class="card">
+
+        <h2>Projects</h2>
+
+        <div class="project">
+
+            <h3>SkillMatch+</h3>
+
+            <p>
+                Student Skill Exchange Platform.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+                Responsive animated personal website.
+            </p>
+
+        </div>
+
+    </section>
+
+<section id="contact" class="card">
+
+    <h2>Contact Me</h2>
+
+    <form id="contact-form" class="contact-form">
+
+<input
+    type="text"
+    name="name"
+    placeholder="Enter your name"
+    required
+>
+
+<input
+    type="email"
+    name="email"
+    placeholder="Enter your email address"
+    required
+>
+
+<textarea
+    name="message"
+    placeholder="Write your message here..."
+    required
+></textarea>
+></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<audio id="popSound">
+    <source src="sounds/pop.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="popSound">
+    <source src="sounds/pop.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init({
+    publicKey: "QXwq4ns66GeyMNnvh"
+});
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
